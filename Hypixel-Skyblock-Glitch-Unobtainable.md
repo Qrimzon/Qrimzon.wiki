@@ -53,7 +53,7 @@ Frosty Snowball
 Wet Sponge                     
 Beacon                         
 Enchantless Enchanted Book
-Beta Tester                    
+,Beta Tester                    
 Skele Skull                    
 OG Armor Stand 
 Sleeping Eye                   
