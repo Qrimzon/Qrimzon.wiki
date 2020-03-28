@@ -52,7 +52,7 @@ No Type Rune
 Frosty Snowball                
 Wet Sponge                     
 Beacon                         
-Enchantless Enchanted Book 
+Enchantless Enchanted Book
 Beta Tester                    
 Skele Skull                    
 OG Armor Stand 
